@@ -1,0 +1,23 @@
+# Maxfiy sozlamalar
+.env
+*.env
+!.env.example
+
+# Ma'lumotlar bazasi
+*.sqlite3
+db.sqlite3-journal
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Django
+media/
+*.log
